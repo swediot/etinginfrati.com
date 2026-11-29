@@ -1,6 +1,10 @@
 year_count: '190'
-to_read_count: '1436'
+to_read_count: '1435'
 currently_reading:
+- title: The Plotters
+  author: Un-su Kim
+  url: https://app.thestorygraph.com/books/290e507c-44db-4cbb-9719-fcf35584e675
+  image: https://cdn.thestorygraph.com/jjui3fxrskmnry96ccuyvjp4msug
 - title: Rejection
   author: Tony Tulathimutte
   url: https://app.thestorygraph.com/books/cfb2f1ce-46d9-424b-8f67-ef48e9fa42e5
@@ -27,23 +31,23 @@ recently_read:
   url: https://app.thestorygraph.com/books/4b23edad-bdff-49e2-b6d1-e07acb3a6b39
   image: https://cdn.thestorygraph.com/zjyiqz3ypp7p8jzwa7sd9ejrvqtn
 recent_five_star:
-- title: The Buddha in the Attic
-  author: Julie Otsuka
-  url: https://app.thestorygraph.com/books/79ec7d41-7b14-430d-9331-16c90c32a622
-  image: https://cdn.thestorygraph.com/2jsff281oyp02vl60ru3lfroierf
-- title: 'Crossing: A Novel'
-  author: Pajtim Statovci
-  url: https://app.thestorygraph.com/books/998ba3fc-7b9a-4e07-a4c1-ed53b689e480
-  image: https://cdn.thestorygraph.com/tbuf3inimw1wgsnnaowanw0vwlw1
-- title: Etna
-  author: Paul Yoon
-  url: https://app.thestorygraph.com/books/5cc05383-1382-47bd-9ced-76d42522b0cf
-  image: https://cdn.thestorygraph.com/789lnfn5vs2ldth1wfvcblov5zj4
-- title: The Summer My Mother Had Green Eyes
-  author: Tatiana Țîbuleac
-  url: https://app.thestorygraph.com/books/062c9d8d-3ca8-4a64-b6f9-114810d4b06f
-  image: https://cdn.thestorygraph.com/s7biemu80don25crqfjp69tnhmq8
-- title: 'Huna: A Memoir'
-  author: Abdelrahman ElGendy
-  url: https://app.thestorygraph.com/books/738dfcac-c311-47ed-93b5-067d1b9fd491
-  image: https://cdn.thestorygraph.com/kz4uwe6tpky928ql3bqg4emq5ree
+- title: The Lost Daughter
+  author: Elena Ferrante
+  url: https://app.thestorygraph.com/books/fee0dc96-8057-49d4-871c-4649b9b8cdb4
+  image: https://cdn.thestorygraph.com/7q7t7eee7ufuo0xtr5y6h1ykp9gz
+- title: The Undocumented Americans
+  author: Karla Cornejo Villavicencio
+  url: https://app.thestorygraph.com/books/2126e520-8a3d-4657-a38a-4dec7ec46207
+  image: https://cdn.thestorygraph.com/rm2ppkpq5viltebv0x633xeydq1c
+- title: After the Quake
+  author: Haruki Murakami
+  url: https://app.thestorygraph.com/books/3fcb8935-b568-4805-89ef-57153797a336
+  image: https://cdn.thestorygraph.com/imfi4mcfxftypfljxsgsua3smpxq
+- title: Julia
+  author: Sandra Newman
+  url: https://app.thestorygraph.com/books/735ac1ea-bf65-4122-99f4-4e1345690f41
+  image: https://cdn.thestorygraph.com/8sep16g3qz3pueb3jwwipfyeypkk
+- title: The Emperor of Gladness
+  author: Ocean Vuong
+  url: https://app.thestorygraph.com/books/1397b44d-21d3-418e-a325-db1730c08f4a
+  image: https://cdn.thestorygraph.com/yyhygythem9wk28ws6vsad9a3tck
