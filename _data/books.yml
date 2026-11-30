@@ -1,15 +1,19 @@
-year_count: '190'
+year_count: '191'
 to_read_count: '1435'
 currently_reading:
+- title: Detective Story
+  author: Imre Kertész
+  url: https://app.thestorygraph.com/books/b8fe6da1-f911-4618-9318-677793bbd638
+  image: https://cdn.thestorygraph.com/no5edui4d14pabskt2luenk73vz1
 - title: The Plotters
   author: Un-su Kim
   url: https://app.thestorygraph.com/books/290e507c-44db-4cbb-9719-fcf35584e675
   image: https://cdn.thestorygraph.com/jjui3fxrskmnry96ccuyvjp4msug
+recently_read:
 - title: Rejection
   author: Tony Tulathimutte
   url: https://app.thestorygraph.com/books/cfb2f1ce-46d9-424b-8f67-ef48e9fa42e5
   image: https://cdn.thestorygraph.com/drm33l02nuhjdlmxi57y5rs9i60b
-recently_read:
 - title: The Cellist of Sarajevo
   author: Steven Galloway
   url: https://app.thestorygraph.com/books/7794abdb-89a1-4c91-bc09-f739341b91db
@@ -26,28 +30,24 @@ recently_read:
   author: Ilan Pappé
   url: https://app.thestorygraph.com/books/5f89c282-c594-461d-a01b-44b1ff16230b
   image: https://cdn.thestorygraph.com/kmwze6y36tdjun0b7b2iockymrje
-- title: A World of Strangers
-  author: Nadine Gordimer
-  url: https://app.thestorygraph.com/books/4b23edad-bdff-49e2-b6d1-e07acb3a6b39
-  image: https://cdn.thestorygraph.com/zjyiqz3ypp7p8jzwa7sd9ejrvqtn
 recent_five_star:
-- title: The Lost Daughter
-  author: Elena Ferrante
-  url: https://app.thestorygraph.com/books/fee0dc96-8057-49d4-871c-4649b9b8cdb4
-  image: https://cdn.thestorygraph.com/7q7t7eee7ufuo0xtr5y6h1ykp9gz
-- title: The Undocumented Americans
-  author: Karla Cornejo Villavicencio
-  url: https://app.thestorygraph.com/books/2126e520-8a3d-4657-a38a-4dec7ec46207
-  image: https://cdn.thestorygraph.com/rm2ppkpq5viltebv0x633xeydq1c
-- title: After the Quake
+- title: 'The Abandoners: Of Mothers and Monsters'
+  author: Begoña Gómez Urzaiz
+  url: https://app.thestorygraph.com/books/0376fc83-2e53-445d-8314-c63402cc1425
+  image: https://cdn.thestorygraph.com/xnmebubd0q8mt2kfzqbv13ew91r5
+- title: The Summer My Mother Had Green Eyes
+  author: Tatiana Țîbuleac
+  url: https://app.thestorygraph.com/books/062c9d8d-3ca8-4a64-b6f9-114810d4b06f
+  image: https://cdn.thestorygraph.com/s7biemu80don25crqfjp69tnhmq8
+- title: The Wind-Up Bird Chronicle
   author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/3fcb8935-b568-4805-89ef-57153797a336
-  image: https://cdn.thestorygraph.com/imfi4mcfxftypfljxsgsua3smpxq
-- title: Julia
-  author: Sandra Newman
-  url: https://app.thestorygraph.com/books/735ac1ea-bf65-4122-99f4-4e1345690f41
-  image: https://cdn.thestorygraph.com/8sep16g3qz3pueb3jwwipfyeypkk
-- title: The Emperor of Gladness
-  author: Ocean Vuong
-  url: https://app.thestorygraph.com/books/1397b44d-21d3-418e-a325-db1730c08f4a
-  image: https://cdn.thestorygraph.com/yyhygythem9wk28ws6vsad9a3tck
+  url: https://app.thestorygraph.com/books/3b4cd96b-df1b-4d67-ade6-2d33ed65b712
+  image: https://cdn.thestorygraph.com/367hcwbd3z1tso3u9cpn7q8qe0co
+- title: 'The Serviceberry: Abundance and Reciprocity in the Natural World'
+  author: Robin Wall Kimmerer
+  url: https://app.thestorygraph.com/books/db0aad7e-bbd2-4938-ac21-58a7bf9040b8
+  image: https://cdn.thestorygraph.com/dmwxg7qd97mkxqqj5kpn6mbvit27
+- title: Audition
+  author: Katie Kitamura
+  url: https://app.thestorygraph.com/books/59ce80c8-8920-466b-bab5-2cf40ed070c5
+  image: https://cdn.thestorygraph.com/f0eiqp33at0axkdwumypmdsyuk3s
