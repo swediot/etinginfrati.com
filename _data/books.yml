@@ -1,15 +1,19 @@
-year_count: '192'
-to_read_count: '1440'
+year_count: '193'
+to_read_count: '1442'
 currently_reading:
+- title: 'So You Want to Own Greenland?: Lessons from the Vikings to Trump'
+  author: Elizabeth Buchanan
+  url: https://app.thestorygraph.com/books/3600a5f3-8d82-4daf-afd5-16f5c0854668
+  image: https://cdn.thestorygraph.com/1r55eqncjdzzgcd22iuvn7g9p9ez
+- title: Blood, Sweat and Tears
+  author: Ruben Verwaal
+  url: https://app.thestorygraph.com/books/f6d522f2-12ae-406e-8c34-ff35c2f8fe14
+  image: https://cdn.thestorygraph.com/pat755vuv7fw7pe9tp6rz5a2lx9r
+recently_read:
 - title: 'Before We Were Trans: A New History of Gender'
   author: Kit Heyam
   url: https://app.thestorygraph.com/books/b4eb7927-927c-4e1b-8f6b-953cf699f57a
   image: https://cdn.thestorygraph.com/mlk3gxg3xhi9cykxnt53ox3x2gpz
-- title: Detective Story
-  author: Imre Kertész
-  url: https://app.thestorygraph.com/books/b8fe6da1-f911-4618-9318-677793bbd638
-  image: https://cdn.thestorygraph.com/no5edui4d14pabskt2luenk73vz1
-recently_read:
 - title: The Plotters
   author: Un-su Kim
   url: https://app.thestorygraph.com/books/290e507c-44db-4cbb-9719-fcf35584e675
@@ -26,28 +30,24 @@ recently_read:
   author: W.G. Sebald
   url: https://app.thestorygraph.com/books/80708b5f-bfb9-4145-b176-817ee5ce1f70
   image: https://cdn.thestorygraph.com/rjsqwvke0e9t233yqua3c9c21y79
-- title: May We Feed the King
-  author: Rebecca Perry
-  url: https://app.thestorygraph.com/books/fc6e9a79-0763-49c2-abcd-464d191c29d7
-  image: https://cdn.thestorygraph.com/2xzbqai9ky5iud2f4dow39fiocgm
 recent_five_star:
-- title: May We Feed the King
-  author: Rebecca Perry
-  url: https://app.thestorygraph.com/books/fc6e9a79-0763-49c2-abcd-464d191c29d7
-  image: https://cdn.thestorygraph.com/2xzbqai9ky5iud2f4dow39fiocgm
-- title: Tomorrow, and Tomorrow, and Tomorrow
-  author: Gabrielle Zevin
-  url: https://app.thestorygraph.com/books/167cc896-1a42-4383-8189-56630e602911
-  image: https://cdn.thestorygraph.com/aog3yjbw2slrhigvdsulwkkokz4r
-- title: Eastbound
-  author: Maylis de Kerangal
-  url: https://app.thestorygraph.com/books/ff91d8df-0eeb-49c1-b408-d3942bbcb3cc
-  image: https://cdn.thestorygraph.com/oq7d2t8dl6zirskc7ut6u8yjeaqp
-- title: Anish & Antony Take Afghanistan
-  author: Scott King
-  url: https://app.thestorygraph.com/books/f5e382cc-8eec-4489-aaac-3e334837e0e3
-  image: https://cdn.thestorygraph.com/4pt8bnsspd8jx13jzjajf3bzhofz
-- title: Closely Observed Trains
-  author: Bohumil Hrabal
-  url: https://app.thestorygraph.com/books/a0ef9c1d-cf1b-4cbb-b039-13e0dd12476e
-  image: https://cdn.thestorygraph.com/1db9rd8zvvjn634bnsrlnx3kb42x
+- title: 'The Serviceberry: Abundance and Reciprocity in the Natural World'
+  author: Robin Wall Kimmerer
+  url: https://app.thestorygraph.com/books/db0aad7e-bbd2-4938-ac21-58a7bf9040b8
+  image: https://cdn.thestorygraph.com/dmwxg7qd97mkxqqj5kpn6mbvit27
+- title: How to Get Filthy Rich in Rising Asia
+  author: Mohsin Hamid
+  url: https://app.thestorygraph.com/books/cfc98d7e-21ff-4a10-8c9e-0f26e5f6858c
+  image: https://cdn.thestorygraph.com/emtxikoipdkr7rnxwxgg2gao7tde
+- title: 'Blitzed: Drugs in Nazi Germany'
+  author: Norman Ohler
+  url: https://app.thestorygraph.com/books/41abe324-acbe-45ba-afd2-e57e0cc67c99
+  image: https://cdn.thestorygraph.com/hb3abf8p39e1hqufn7blg5t9a2h8
+- title: Autumn
+  author: Ali Smith
+  url: https://app.thestorygraph.com/books/4ad1f3fb-04cd-4c92-b5bb-e7132a945cd5
+  image: https://cdn.thestorygraph.com/2abqbxl0zw95m2vtnxm6ad22xsx5
+- title: Letters to Camondo
+  author: Edmund de Waal
+  url: https://app.thestorygraph.com/books/78d64eef-a88f-490d-b7e7-f7d2201d1f48
+  image: https://cdn.thestorygraph.com/vppmqri6pmjlktenrh2w7947d1pd
