@@ -1,15 +1,15 @@
-year_count: '195'
+year_count: '196'
 to_read_count: '1445'
 currently_reading:
 - title: Strange Pictures
   author: Uketsu
   url: https://app.thestorygraph.com/books/d299f4ac-a4c4-40ad-ab6e-192a155068e7
   image: https://cdn.thestorygraph.com/ntia76nxtfcfn43vdprov53rs3ge
+recently_read:
 - title: 'Maid: Hard Work, Low Pay, and a Mother''s Will to Survive'
   author: Stephanie Land
   url: https://app.thestorygraph.com/books/4b487b58-c3b9-4538-adab-301c05c64e8e
   image: https://cdn.thestorygraph.com/fpqnolpitfswrs1an2jqgqlk5v70
-recently_read:
 - title: 'So You Want to Own Greenland?: Lessons from the Vikings to Trump'
   author: Elizabeth Buchanan
   url: https://app.thestorygraph.com/books/3600a5f3-8d82-4daf-afd5-16f5c0854668
@@ -26,28 +26,24 @@ recently_read:
   author: Un-su Kim
   url: https://app.thestorygraph.com/books/290e507c-44db-4cbb-9719-fcf35584e675
   image: https://cdn.thestorygraph.com/jjui3fxrskmnry96ccuyvjp4msug
-- title: Rejection
-  author: Tony Tulathimutte
-  url: https://app.thestorygraph.com/books/cfb2f1ce-46d9-424b-8f67-ef48e9fa42e5
-  image: https://cdn.thestorygraph.com/drm33l02nuhjdlmxi57y5rs9i60b
 recent_five_star:
-- title: A Family Matter
-  author: Claire Lynch
-  url: https://app.thestorygraph.com/books/841279e8-3b9c-4c93-baa0-18e4b0fece5f
-  image: https://cdn.thestorygraph.com/e46cbs9paljgd5kz0mgqnkn3mnp8
-- title: I'll Never Call Him Dad Again
-  author: Caroline Darian
-  url: https://app.thestorygraph.com/books/a34a5a11-0658-4f15-a103-8f7d54fb5710
-  image: https://cdn.thestorygraph.com/jyy12jhspre521eefg6l2upi0nkb
-- title: Eastbound
-  author: Maylis de Kerangal
-  url: https://app.thestorygraph.com/books/ff91d8df-0eeb-49c1-b408-d3942bbcb3cc
-  image: https://cdn.thestorygraph.com/oq7d2t8dl6zirskc7ut6u8yjeaqp
-- title: Colorless Tsukuru Tazaki and His Years of Pilgrimage
-  author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/5568d8e9-4ed2-4a1f-80a5-9d2bf811f607
-  image: https://cdn.thestorygraph.com/nr1x4gsii7o4t2kjy5q9izvq7gci
-- title: The Cellist of Sarajevo
-  author: Steven Galloway
-  url: https://app.thestorygraph.com/books/7794abdb-89a1-4c91-bc09-f739341b91db
-  image: https://cdn.thestorygraph.com/erxsfjilgiu0z2uwippbc59tz49s
+- title: Sky Daddy
+  author: Kate Folk
+  url: https://app.thestorygraph.com/books/80848959-e72c-4b64-8d8b-7912843a6423
+  image: https://cdn.thestorygraph.com/s30azdudyd45n46nqyf6f5q1fdhv
+- title: 'The Finest Hotel in Kabul: A People''s History of Afghanistan'
+  author: Lyse Doucet
+  url: https://app.thestorygraph.com/books/c1b96ed6-0496-4217-a7ff-1bdc83f975e4
+  image: https://cdn.thestorygraph.com/y1mlkdilws1oaby4ie47m3ldw899
+- title: The Wren, The Wren
+  author: Anne Enright
+  url: https://app.thestorygraph.com/books/7ed8bc02-2aeb-4836-b115-5e163af27295
+  image: https://cdn.thestorygraph.com/4emxy6g7qyejpyvvb0tusd467lr7
+- title: How to Get Filthy Rich in Rising Asia
+  author: Mohsin Hamid
+  url: https://app.thestorygraph.com/books/cfc98d7e-21ff-4a10-8c9e-0f26e5f6858c
+  image: https://cdn.thestorygraph.com/emtxikoipdkr7rnxwxgg2gao7tde
+- title: 'The Serviceberry: Abundance and Reciprocity in the Natural World'
+  author: Robin Wall Kimmerer
+  url: https://app.thestorygraph.com/books/db0aad7e-bbd2-4938-ac21-58a7bf9040b8
+  image: https://cdn.thestorygraph.com/dmwxg7qd97mkxqqj5kpn6mbvit27
