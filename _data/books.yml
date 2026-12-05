@@ -1,6 +1,15 @@
-year_count: '193'
-to_read_count: '1446'
+year_count: '195'
+to_read_count: '1445'
 currently_reading:
+- title: Strange Pictures
+  author: Uketsu
+  url: https://app.thestorygraph.com/books/d299f4ac-a4c4-40ad-ab6e-192a155068e7
+  image: https://cdn.thestorygraph.com/ntia76nxtfcfn43vdprov53rs3ge
+- title: 'Maid: Hard Work, Low Pay, and a Mother''s Will to Survive'
+  author: Stephanie Land
+  url: https://app.thestorygraph.com/books/4b487b58-c3b9-4538-adab-301c05c64e8e
+  image: https://cdn.thestorygraph.com/fpqnolpitfswrs1an2jqgqlk5v70
+recently_read:
 - title: 'So You Want to Own Greenland?: Lessons from the Vikings to Trump'
   author: Elizabeth Buchanan
   url: https://app.thestorygraph.com/books/3600a5f3-8d82-4daf-afd5-16f5c0854668
@@ -9,7 +18,6 @@ currently_reading:
   author: Ruben Verwaal
   url: https://app.thestorygraph.com/books/f6d522f2-12ae-406e-8c34-ff35c2f8fe14
   image: https://cdn.thestorygraph.com/pat755vuv7fw7pe9tp6rz5a2lx9r
-recently_read:
 - title: 'Before We Were Trans: A New History of Gender'
   author: Kit Heyam
   url: https://app.thestorygraph.com/books/b4eb7927-927c-4e1b-8f6b-953cf699f57a
@@ -22,32 +30,24 @@ recently_read:
   author: Tony Tulathimutte
   url: https://app.thestorygraph.com/books/cfb2f1ce-46d9-424b-8f67-ef48e9fa42e5
   image: https://cdn.thestorygraph.com/drm33l02nuhjdlmxi57y5rs9i60b
+recent_five_star:
+- title: A Family Matter
+  author: Claire Lynch
+  url: https://app.thestorygraph.com/books/841279e8-3b9c-4c93-baa0-18e4b0fece5f
+  image: https://cdn.thestorygraph.com/e46cbs9paljgd5kz0mgqnkn3mnp8
+- title: I'll Never Call Him Dad Again
+  author: Caroline Darian
+  url: https://app.thestorygraph.com/books/a34a5a11-0658-4f15-a103-8f7d54fb5710
+  image: https://cdn.thestorygraph.com/jyy12jhspre521eefg6l2upi0nkb
+- title: Eastbound
+  author: Maylis de Kerangal
+  url: https://app.thestorygraph.com/books/ff91d8df-0eeb-49c1-b408-d3942bbcb3cc
+  image: https://cdn.thestorygraph.com/oq7d2t8dl6zirskc7ut6u8yjeaqp
+- title: Colorless Tsukuru Tazaki and His Years of Pilgrimage
+  author: Haruki Murakami
+  url: https://app.thestorygraph.com/books/5568d8e9-4ed2-4a1f-80a5-9d2bf811f607
+  image: https://cdn.thestorygraph.com/nr1x4gsii7o4t2kjy5q9izvq7gci
 - title: The Cellist of Sarajevo
   author: Steven Galloway
   url: https://app.thestorygraph.com/books/7794abdb-89a1-4c91-bc09-f739341b91db
   image: https://cdn.thestorygraph.com/erxsfjilgiu0z2uwippbc59tz49s
-- title: Austerlitz
-  author: W.G. Sebald
-  url: https://app.thestorygraph.com/books/80708b5f-bfb9-4145-b176-817ee5ce1f70
-  image: https://cdn.thestorygraph.com/rjsqwvke0e9t233yqua3c9c21y79
-recent_five_star:
-- title: The Emperor of Gladness
-  author: Ocean Vuong
-  url: https://app.thestorygraph.com/books/1397b44d-21d3-418e-a325-db1730c08f4a
-  image: https://cdn.thestorygraph.com/yyhygythem9wk28ws6vsad9a3tck
-- title: Saint X
-  author: Alexis Schaitkin
-  url: https://app.thestorygraph.com/books/67fa69db-c02d-4304-9195-93848ea2a371
-  image: https://cdn.thestorygraph.com/ghvty0r5x52k39tnofh3dbcdys6w
-- title: The Last White Man
-  author: Mohsin Hamid
-  url: https://app.thestorygraph.com/books/f5416655-55da-45e8-b6c9-63ed2f8626ac
-  image: https://cdn.thestorygraph.com/rml0pm5vdxx9pwg11y8a3sd57js2
-- title: How to Get Filthy Rich in Rising Asia
-  author: Mohsin Hamid
-  url: https://app.thestorygraph.com/books/cfc98d7e-21ff-4a10-8c9e-0f26e5f6858c
-  image: https://cdn.thestorygraph.com/emtxikoipdkr7rnxwxgg2gao7tde
-- title: May We Feed the King
-  author: Rebecca Perry
-  url: https://app.thestorygraph.com/books/fc6e9a79-0763-49c2-abcd-464d191c29d7
-  image: https://cdn.thestorygraph.com/2xzbqai9ky5iud2f4dow39fiocgm
