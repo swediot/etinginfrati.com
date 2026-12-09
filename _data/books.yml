@@ -1,15 +1,23 @@
-year_count: '199'
-to_read_count: '1444'
+year_count: '201'
+to_read_count: '1442'
 currently_reading:
-- title: 'Murakami T: The T-Shirts I Love'
-  author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/317c8629-bcbe-4a6f-a97a-848e784a49d0
-  image: https://cdn.thestorygraph.com/u05igt87tzedgdu538sb70yhnf8r
+- title: 'Truth Telling: Seven Conversations about Indigenous Life in Canada'
+  author: Michelle Good
+  url: https://app.thestorygraph.com/books/8a2d16ba-6ccc-4c6b-9a4d-2d06c9c2f8ad
+  image: https://cdn.thestorygraph.com/zga25x2ntptxg3lym2hwekiqkj6x
 - title: Stories of Your Life and Others
   author: Ted Chiang
   url: https://app.thestorygraph.com/books/75efee6b-7622-4971-ad1e-95f85a8eb775
   image: https://cdn.thestorygraph.com/erizrwe3hah7bdorcwksf1l15xf2
 recently_read:
+- title: Indelicacy
+  author: Amina Cain
+  url: https://app.thestorygraph.com/books/bcbc246c-6d1f-40ca-9520-ad16a9a2798d
+  image: https://cdn.thestorygraph.com/vmd0fkmdm3bh6qe7lpkxkkndm0p1
+- title: 'Murakami T: The T-Shirts I Love'
+  author: Haruki Murakami
+  url: https://app.thestorygraph.com/books/317c8629-bcbe-4a6f-a97a-848e784a49d0
+  image: https://cdn.thestorygraph.com/u05igt87tzedgdu538sb70yhnf8r
 - title: Strange Pictures
   author: Uketsu
   url: https://app.thestorygraph.com/books/d299f4ac-a4c4-40ad-ab6e-192a155068e7
@@ -22,32 +30,24 @@ recently_read:
   author: Henry Hoke
   url: https://app.thestorygraph.com/books/6d02505c-4b16-444b-9193-cf448c616854
   image: https://cdn.thestorygraph.com/zfsbcktvgvl3m97p207ge5uqasy3
-- title: 'Maid: Hard Work, Low Pay, and a Mother''s Will to Survive'
-  author: Stephanie Land
-  url: https://app.thestorygraph.com/books/4b487b58-c3b9-4538-adab-301c05c64e8e
-  image: https://cdn.thestorygraph.com/fpqnolpitfswrs1an2jqgqlk5v70
-- title: 'So You Want to Own Greenland?: Lessons from the Vikings to Trump'
-  author: Elizabeth Buchanan
-  url: https://app.thestorygraph.com/books/3600a5f3-8d82-4daf-afd5-16f5c0854668
-  image: https://cdn.thestorygraph.com/1r55eqncjdzzgcd22iuvn7g9p9ez
 recent_five_star:
-- title: Heart, Be at Peace
-  author: Donal Ryan
-  url: https://app.thestorygraph.com/books/ef8b276a-7ee6-4b5d-ba65-563870011606
-  image: https://cdn.thestorygraph.com/dcvp0b39iff2kmv9s9rv2ulg3gqg
-- title: 'Seven Fallen Feathers: Racism, Death, and Hard Truths in a Northern City'
-  author: Tanya Talaga
-  url: https://app.thestorygraph.com/books/6a2f95d6-2199-4e7e-82f9-918ac7dc2330
-  image: https://cdn.thestorygraph.com/27un6jzlr5dbg05hckfsp3z1nrcb
-- title: The Wind-Up Bird Chronicle
-  author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/3b4cd96b-df1b-4d67-ade6-2d33ed65b712
-  image: https://cdn.thestorygraph.com/367hcwbd3z1tso3u9cpn7q8qe0co
-- title: Autumn
-  author: Ali Smith
-  url: https://app.thestorygraph.com/books/4ad1f3fb-04cd-4c92-b5bb-e7132a945cd5
-  image: https://cdn.thestorygraph.com/2abqbxl0zw95m2vtnxm6ad22xsx5
-- title: How to Get Filthy Rich in Rising Asia
-  author: Mohsin Hamid
-  url: https://app.thestorygraph.com/books/cfc98d7e-21ff-4a10-8c9e-0f26e5f6858c
-  image: https://cdn.thestorygraph.com/emtxikoipdkr7rnxwxgg2gao7tde
+- title: Closely Observed Trains
+  author: Bohumil Hrabal
+  url: https://app.thestorygraph.com/books/a0ef9c1d-cf1b-4cbb-b039-13e0dd12476e
+  image: https://cdn.thestorygraph.com/1db9rd8zvvjn634bnsrlnx3kb42x
+- title: So Late in the Day
+  author: Claire Keegan
+  url: https://app.thestorygraph.com/books/75515a65-7c16-43e9-95e6-9c9b1c412ee2
+  image: https://cdn.thestorygraph.com/04qtpbkj0t2e3t6ykvi98pvr1wta
+- title: 'The Abandoners: Of Mothers and Monsters'
+  author: Begoña Gómez Urzaiz
+  url: https://app.thestorygraph.com/books/0376fc83-2e53-445d-8314-c63402cc1425
+  image: https://cdn.thestorygraph.com/xnmebubd0q8mt2kfzqbv13ew91r5
+- title: Etna
+  author: Paul Yoon
+  url: https://app.thestorygraph.com/books/5cc05383-1382-47bd-9ced-76d42522b0cf
+  image: https://cdn.thestorygraph.com/789lnfn5vs2ldth1wfvcblov5zj4
+- title: 'Blitzed: Drugs in Nazi Germany'
+  author: Norman Ohler
+  url: https://app.thestorygraph.com/books/41abe324-acbe-45ba-afd2-e57e0cc67c99
+  image: https://cdn.thestorygraph.com/hb3abf8p39e1hqufn7blg5t9a2h8
