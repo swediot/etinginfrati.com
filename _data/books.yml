@@ -1,15 +1,23 @@
-year_count: '197'
-to_read_count: '1446'
+year_count: '199'
+to_read_count: '1444'
 currently_reading:
-- title: The Sunflower Boys
-  author: Sam Wachman
-  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
-  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
+- title: 'Murakami T: The T-Shirts I Love'
+  author: Haruki Murakami
+  url: https://app.thestorygraph.com/books/317c8629-bcbe-4a6f-a97a-848e784a49d0
+  image: https://cdn.thestorygraph.com/u05igt87tzedgdu538sb70yhnf8r
+- title: Stories of Your Life and Others
+  author: Ted Chiang
+  url: https://app.thestorygraph.com/books/75efee6b-7622-4971-ad1e-95f85a8eb775
+  image: https://cdn.thestorygraph.com/erizrwe3hah7bdorcwksf1l15xf2
+recently_read:
 - title: Strange Pictures
   author: Uketsu
   url: https://app.thestorygraph.com/books/d299f4ac-a4c4-40ad-ab6e-192a155068e7
   image: https://cdn.thestorygraph.com/ntia76nxtfcfn43vdprov53rs3ge
-recently_read:
+- title: The Sunflower Boys
+  author: Sam Wachman
+  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
+  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
 - title: Open Throat
   author: Henry Hoke
   url: https://app.thestorygraph.com/books/6d02505c-4b16-444b-9193-cf448c616854
@@ -22,32 +30,24 @@ recently_read:
   author: Elizabeth Buchanan
   url: https://app.thestorygraph.com/books/3600a5f3-8d82-4daf-afd5-16f5c0854668
   image: https://cdn.thestorygraph.com/1r55eqncjdzzgcd22iuvn7g9p9ez
-- title: Blood, Sweat and Tears
-  author: Ruben Verwaal
-  url: https://app.thestorygraph.com/books/f6d522f2-12ae-406e-8c34-ff35c2f8fe14
-  image: https://cdn.thestorygraph.com/pat755vuv7fw7pe9tp6rz5a2lx9r
-- title: 'Before We Were Trans: A New History of Gender'
-  author: Kit Heyam
-  url: https://app.thestorygraph.com/books/b4eb7927-927c-4e1b-8f6b-953cf699f57a
-  image: https://cdn.thestorygraph.com/mlk3gxg3xhi9cykxnt53ox3x2gpz
 recent_five_star:
-- title: Hunchback
-  author: Saou Ichikawa
-  url: https://app.thestorygraph.com/books/a850435e-ea74-4da2-823f-b0b01f93bb4f
-  image: https://cdn.thestorygraph.com/q6zlvpws7mdlbgcjpn0vjps0fm1h
-- title: 'Blitzed: Drugs in Nazi Germany'
-  author: Norman Ohler
-  url: https://app.thestorygraph.com/books/41abe324-acbe-45ba-afd2-e57e0cc67c99
-  image: https://cdn.thestorygraph.com/hb3abf8p39e1hqufn7blg5t9a2h8
-- title: James
-  author: Percival Everett
-  url: https://app.thestorygraph.com/books/23b4494e-6fd7-41db-88e7-0dc8d6115462
-  image: https://cdn.thestorygraph.com/3qmwqx0owa2m6e707phtbx84zmsc
-- title: The Wax Child
-  author: Olga Ravn
-  url: https://app.thestorygraph.com/books/b9d670ad-56a4-4b68-96d9-6cd68630804c
-  image: https://cdn.thestorygraph.com/c0w6qffxsvhr5hrmfrjtn8kux177
-- title: The Wind-Up Bird Chronicle
-  author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/3b4cd96b-df1b-4d67-ade6-2d33ed65b712
-  image: https://cdn.thestorygraph.com/367hcwbd3z1tso3u9cpn7q8qe0co
+- title: Dubliners
+  author: James Joyce
+  url: https://app.thestorygraph.com/books/43e6f524-f46b-4ed0-b66e-081cfe05e201
+  image: https://cdn.thestorygraph.com/lh8uwo3gtmzp4hoqeihyfg69rqv3
+- title: 'Nocturnes: Five Stories of Music and Nightfall'
+  author: Kazuo Ishiguro
+  url: https://app.thestorygraph.com/books/8dfdc64b-d23a-4b0d-b45d-07d9cb7593a7
+  image: https://cdn.thestorygraph.com/ha8tg7qqfivpm7svu56mn1os9ncu
+- title: Autumn
+  author: Ali Smith
+  url: https://app.thestorygraph.com/books/4ad1f3fb-04cd-4c92-b5bb-e7132a945cd5
+  image: https://cdn.thestorygraph.com/2abqbxl0zw95m2vtnxm6ad22xsx5
+- title: The Summer My Mother Had Green Eyes
+  author: Tatiana Țîbuleac
+  url: https://app.thestorygraph.com/books/062c9d8d-3ca8-4a64-b6f9-114810d4b06f
+  image: https://cdn.thestorygraph.com/s7biemu80don25crqfjp69tnhmq8
+- title: Spent
+  author: Alison Bechdel
+  url: https://app.thestorygraph.com/books/22694bf4-0685-496a-9ad4-927e31ba5218
+  image: https://cdn.thestorygraph.com/bhnkhiwb4tlpfmvgr9l8x6xl7s00
