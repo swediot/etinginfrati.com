@@ -31,23 +31,23 @@ recently_read:
   url: https://app.thestorygraph.com/books/6d02505c-4b16-444b-9193-cf448c616854
   image: https://cdn.thestorygraph.com/zfsbcktvgvl3m97p207ge5uqasy3
 recent_five_star:
-- title: Closely Observed Trains
-  author: Bohumil Hrabal
-  url: https://app.thestorygraph.com/books/a0ef9c1d-cf1b-4cbb-b039-13e0dd12476e
-  image: https://cdn.thestorygraph.com/1db9rd8zvvjn634bnsrlnx3kb42x
-- title: So Late in the Day
-  author: Claire Keegan
-  url: https://app.thestorygraph.com/books/75515a65-7c16-43e9-95e6-9c9b1c412ee2
-  image: https://cdn.thestorygraph.com/04qtpbkj0t2e3t6ykvi98pvr1wta
-- title: 'The Abandoners: Of Mothers and Monsters'
-  author: Begoña Gómez Urzaiz
-  url: https://app.thestorygraph.com/books/0376fc83-2e53-445d-8314-c63402cc1425
-  image: https://cdn.thestorygraph.com/xnmebubd0q8mt2kfzqbv13ew91r5
-- title: Etna
-  author: Paul Yoon
-  url: https://app.thestorygraph.com/books/5cc05383-1382-47bd-9ced-76d42522b0cf
-  image: https://cdn.thestorygraph.com/789lnfn5vs2ldth1wfvcblov5zj4
-- title: 'Blitzed: Drugs in Nazi Germany'
-  author: Norman Ohler
-  url: https://app.thestorygraph.com/books/41abe324-acbe-45ba-afd2-e57e0cc67c99
-  image: https://cdn.thestorygraph.com/hb3abf8p39e1hqufn7blg5t9a2h8
+- title: The Ethnic Cleansing of Palestine
+  author: Ilan Pappé
+  url: https://app.thestorygraph.com/books/5f89c282-c594-461d-a01b-44b1ff16230b
+  image: https://cdn.thestorygraph.com/kmwze6y36tdjun0b7b2iockymrje
+- title: So Long a Letter
+  author: Mariama Bâ
+  url: https://app.thestorygraph.com/books/07b02450-c5db-4bf2-b57f-7f69eca5fd65
+  image: https://cdn.thestorygraph.com/77aethja0668kjj1fhxu1nfmlhhv
+- title: Homesick for Another World
+  author: Ottessa Moshfegh
+  url: https://app.thestorygraph.com/books/ef9fd9bd-c330-4034-99e4-bf8dca679eb9
+  image: https://cdn.thestorygraph.com/kz9s6ux9lgtum9phiz543qmm8zo0
+- title: 'Huna: A Memoir'
+  author: Abdelrahman ElGendy
+  url: https://app.thestorygraph.com/books/738dfcac-c311-47ed-93b5-067d1b9fd491
+  image: https://cdn.thestorygraph.com/kz4uwe6tpky928ql3bqg4emq5ree
+- title: Disgrace
+  author: J.M. Coetzee
+  url: https://app.thestorygraph.com/books/b129ab3b-8f70-4c50-b77d-358c8df3f719
+  image: https://cdn.thestorygraph.com/0hrxcx8on8y7mhxdes4omrthfk8o
