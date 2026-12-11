@@ -31,23 +31,24 @@ recently_read:
   url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
   image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
 recent_five_star:
-- title: 'Indignity: A Life Reimagined'
-  author: Lea Ypi
-  url: https://app.thestorygraph.com/books/220aea29-683e-4e56-8f63-ff6628aebb16
-  image: https://cdn.thestorygraph.com/r1f3gi47o6bz0mfi1lgawn49g9v3
-- title: Trilogy
-  author: May-Brit Akerholt, Jon Fosse
-  url: https://app.thestorygraph.com/books/22cfcc06-a3f2-4c42-b689-a5964353ccf8
-  image: https://cdn.thestorygraph.com/wn8oywaxk7b8mght58kc2zbi3g4c
-- title: Audition
-  author: Katie Kitamura
-  url: https://app.thestorygraph.com/books/59ce80c8-8920-466b-bab5-2cf40ed070c5
-  image: https://cdn.thestorygraph.com/f0eiqp33at0axkdwumypmdsyuk3s
-- title: Old God's Time
-  author: Sebastian Barry
-  url: https://app.thestorygraph.com/books/2b871acd-5c20-4966-be8c-5cf901fe99e1
-  image: https://cdn.thestorygraph.com/txb45g5ne1b7fxjbhkmeaqnvj0m1
-- title: 'How Far the Light Reaches: A Life in Ten Sea Creatures'
-  author: Sabrina Imbler
-  url: https://app.thestorygraph.com/books/cff50eb3-7c17-42da-813e-cd66f9addedf
-  image: https://cdn.thestorygraph.com/0znwd7yxzf7o46od8nc5cfjwiizw
+- title: Tomorrow, and Tomorrow, and Tomorrow
+  author: Gabrielle Zevin
+  url: https://app.thestorygraph.com/books/167cc896-1a42-4383-8189-56630e602911
+  image: https://cdn.thestorygraph.com/aog3yjbw2slrhigvdsulwkkokz4r
+- title: 'Boyhood: Scenes from Provincial Life'
+  author: J.M. Coetzee
+  url: https://app.thestorygraph.com/books/f78afe83-6b37-4127-96d8-eec2aa8fbf1d
+  image: https://cdn.thestorygraph.com/hlpfhyggh5x298ywof5epzcyrptn
+- title: Saint X
+  author: Alexis Schaitkin
+  url: https://app.thestorygraph.com/books/67fa69db-c02d-4304-9195-93848ea2a371
+  image: https://cdn.thestorygraph.com/ghvty0r5x52k39tnofh3dbcdys6w
+- title: Will You Care If I Die?
+  author: Nicolas Lunabba
+  url: https://app.thestorygraph.com/books/92c3ff8c-a85b-40d0-aa79-a990fa2494a6
+  image: https://cdn.thestorygraph.com/ya1y2fpx5qnocyttvr0848osk5vv
+- title: 'Enemy of All Mankind: A True Story of Piracy, Power, and History''s First
+    Global Manhunt'
+  author: Steven Johnson
+  url: https://app.thestorygraph.com/books/f750cd95-c9ac-4829-a5d7-93582d266e08
+  image: https://cdn.thestorygraph.com/kzsgb4hy8gpzwgvhj269qd2w9fay
