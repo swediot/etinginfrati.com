@@ -31,24 +31,23 @@ recently_read:
   url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
   image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
 recent_five_star:
-- title: Tomorrow, and Tomorrow, and Tomorrow
-  author: Gabrielle Zevin
-  url: https://app.thestorygraph.com/books/167cc896-1a42-4383-8189-56630e602911
-  image: https://cdn.thestorygraph.com/aog3yjbw2slrhigvdsulwkkokz4r
-- title: 'Boyhood: Scenes from Provincial Life'
-  author: J.M. Coetzee
-  url: https://app.thestorygraph.com/books/f78afe83-6b37-4127-96d8-eec2aa8fbf1d
-  image: https://cdn.thestorygraph.com/hlpfhyggh5x298ywof5epzcyrptn
-- title: Saint X
-  author: Alexis Schaitkin
-  url: https://app.thestorygraph.com/books/67fa69db-c02d-4304-9195-93848ea2a371
-  image: https://cdn.thestorygraph.com/ghvty0r5x52k39tnofh3dbcdys6w
-- title: Will You Care If I Die?
-  author: Nicolas Lunabba
-  url: https://app.thestorygraph.com/books/92c3ff8c-a85b-40d0-aa79-a990fa2494a6
-  image: https://cdn.thestorygraph.com/ya1y2fpx5qnocyttvr0848osk5vv
-- title: 'Enemy of All Mankind: A True Story of Piracy, Power, and History''s First
-    Global Manhunt'
-  author: Steven Johnson
-  url: https://app.thestorygraph.com/books/f750cd95-c9ac-4829-a5d7-93582d266e08
-  image: https://cdn.thestorygraph.com/kzsgb4hy8gpzwgvhj269qd2w9fay
+- title: Light and Thread
+  author: Han Kang
+  url: https://app.thestorygraph.com/books/9854f297-f9b1-4020-becc-8d5721012ec3
+  image: https://cdn.thestorygraph.com/17vtnwtgxer4zwcqm7pridppwijy
+- title: House of Day, House of Night
+  author: Olga Tokarczuk
+  url: https://app.thestorygraph.com/books/47ea3918-aee2-4739-bc4b-0d0789983aef
+  image: https://cdn.thestorygraph.com/oyc04i3dvtfvrffj0i1kiv05w6x2
+- title: 'Blitzed: Drugs in Nazi Germany'
+  author: Norman Ohler
+  url: https://app.thestorygraph.com/books/41abe324-acbe-45ba-afd2-e57e0cc67c99
+  image: https://cdn.thestorygraph.com/hb3abf8p39e1hqufn7blg5t9a2h8
+- title: Hotel Iris
+  author: Yōko Ogawa
+  url: https://app.thestorygraph.com/books/ea035367-6978-4df7-87a5-5ad59686ecfc
+  image: https://cdn.thestorygraph.com/vlnh8ta0k58vxihkys3u2zdb1yhj
+- title: The Wax Child
+  author: Olga Ravn
+  url: https://app.thestorygraph.com/books/b9d670ad-56a4-4b68-96d9-6cd68630804c
+  image: https://cdn.thestorygraph.com/c0w6qffxsvhr5hrmfrjtn8kux177
