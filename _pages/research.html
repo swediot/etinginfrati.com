@@ -11,16 +11,6 @@ author_profile: true
 
 {% include base_path %}
 
-<h1 class="page__title">Publications</h1>
-<div class="research-section">
-{% for post in site.research reversed %}
-  {% if post.category == 'publication' %}
-    {% include archive-single.html %}
-    <div class="research-separator"></div>
-  {% endif %}
-{% endfor %}
-</div>
-
 {% assign working_papers = site.research | where: "category", "working_paper" %}
 {% if working_papers.size > 0 %}
 <h1 class="page__title">Working Papers</h1>
@@ -31,3 +21,13 @@ author_profile: true
 {% endfor %}
 </div>
 {% endif %}
+
+<h1 class="page__title">Publications</h1>
+<div class="research-section">
+{% for post in site.research reversed %}
+  {% if post.category == 'publication' %}
+    {% include archive-single.html %}
+    <div class="research-separator"></div>
+  {% endif %}
+{% endfor %}
+</div>

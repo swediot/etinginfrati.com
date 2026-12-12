@@ -7,7 +7,7 @@ venue: Working Paper
 authors:
   - David Dorn
   - Giulian Etingin-Frati
-  - Jeremias Klaeui
+  - Jeremias Kläui
   - Andreas I. Mueller
   - Michael Siegenthaler
 category: working_paper
