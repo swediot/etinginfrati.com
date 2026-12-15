@@ -31,23 +31,24 @@ recently_read:
   url: https://app.thestorygraph.com/books/d299f4ac-a4c4-40ad-ab6e-192a155068e7
   image: https://cdn.thestorygraph.com/ntia76nxtfcfn43vdprov53rs3ge
 recent_five_star:
-- title: Live Fast
-  author: Brigitte Giraud
-  url: https://app.thestorygraph.com/books/c17e2c94-c230-4590-90ee-000a739ba7e4
-  image: https://cdn.thestorygraph.com/7ph49bv1au2hzz3y5pfkdn9v95ni
-- title: The Book of Chameleons
-  author: José Eduardo Agualusa
-  url: https://app.thestorygraph.com/books/6df4c867-7190-4064-81c1-e2a75f58f5b1
-  image: https://cdn.thestorygraph.com/zlwrxpsca0cp7bi1jbck7oo3anuk
-- title: How to Get Filthy Rich in Rising Asia
+- title: 'Diary of a Murderer: And Other Stories'
+  author: Young-Ha Kim
+  url: https://app.thestorygraph.com/books/8f0f53b9-ee2c-438f-a155-dd1dba7cdb3f
+  image: https://cdn.thestorygraph.com/a8rm3dqfozaj6kbutna3fxia0d26
+- title: The Last White Man
   author: Mohsin Hamid
-  url: https://app.thestorygraph.com/books/cfc98d7e-21ff-4a10-8c9e-0f26e5f6858c
-  image: https://cdn.thestorygraph.com/emtxikoipdkr7rnxwxgg2gao7tde
-- title: So Late in the Day
-  author: Claire Keegan
-  url: https://app.thestorygraph.com/books/75515a65-7c16-43e9-95e6-9c9b1c412ee2
-  image: https://cdn.thestorygraph.com/04qtpbkj0t2e3t6ykvi98pvr1wta
-- title: Etna
-  author: Paul Yoon
-  url: https://app.thestorygraph.com/books/5cc05383-1382-47bd-9ced-76d42522b0cf
-  image: https://cdn.thestorygraph.com/789lnfn5vs2ldth1wfvcblov5zj4
+  url: https://app.thestorygraph.com/books/f5416655-55da-45e8-b6c9-63ed2f8626ac
+  image: https://cdn.thestorygraph.com/rml0pm5vdxx9pwg11y8a3sd57js2
+- title: The Boy, the Mole, the Fox and the Horse
+  author: Charlie Mackesy
+  url: https://app.thestorygraph.com/books/9f1208c1-cde1-4007-a78e-f451ed099e8a
+  image: https://cdn.thestorygraph.com/037r017o5sndn0uz9efwqbii6uld
+- title: Anish & Antony Take Afghanistan
+  author: Scott King
+  url: https://app.thestorygraph.com/books/f5e382cc-8eec-4489-aaac-3e334837e0e3
+  image: https://cdn.thestorygraph.com/4pt8bnsspd8jx13jzjajf3bzhofz
+- title: 'Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings
+    of Plants'
+  author: Robin Wall Kimmerer
+  url: https://app.thestorygraph.com/books/cc0a72df-968e-4c9c-8e5f-e24fef28eca5
+  image: https://cdn.thestorygraph.com/whbvd725ifvtjdhrpy5qh460hj8m
