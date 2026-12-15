@@ -190,3 +190,19 @@ embed[type="application/pdf"] {
     margin: 0 0 0.6em;
   }
 }
+
+/* Press coverage line under a paper's venue */
+.pub-media {
+  font-size: 0.85em;
+  color: #9A938D;
+  margin: -0.6em 0 1em;
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
+
+.page__meta-container .pub-media {
+  margin: 0 0 0.35em;
+}

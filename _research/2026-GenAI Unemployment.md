@@ -3,7 +3,7 @@ title: "Generative AI and Unemployment"
 collection: research
 excerpt: 
 date: 12/2026
-venue: Working Paper
+venue: "URPP Equality of Opportunity Research Series #105"
 authors:
   - David Dorn
   - Giulian Etingin-Frati
@@ -12,6 +12,11 @@ authors:
   - Michael Siegenthaler
 category: working_paper
 paperurl: /files/2026 - GenAI Unemployment.pdf
+media:
+  - outlet: NZZ
+    url: https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170
+  - outlet: Tages-Anzeiger
+    url: https://www.tagesanzeiger.ch/ai-studie-20000-zusaetzliche-arbeitslose-in-der-schweiz-837885467086
 ---
 
 ## Abstract

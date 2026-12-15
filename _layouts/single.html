@@ -52,12 +52,16 @@ layout: default
           <p class="page__venue"> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date:
             "%Y" }} </p>
           {% elsif page.venue and page.date %}
-          <p class="page__venue">Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y"
+          <p class="page__venue">{% unless page.category == 'working_paper' %}Published in {% endunless %}<i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y"
             }} </p>
           {% elsif page.date %}
           <p class="page__date"><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> <time
               datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y"
               }}</time></p>
+          {% endif %}
+
+          {% if page.collection == 'research' %}
+          {% include media-links.html page=page %}
           {% endif %}
 
           {% if page.author %}

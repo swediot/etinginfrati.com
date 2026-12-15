@@ -1,0 +1,12 @@
+{%- comment -%}
+Renders a "Media:" line for a research item with press coverage.
+Front matter on the _research entry:
+  media:
+    - outlet: NZZ
+      url: https://...
+{%- endcomment -%}
+{%- if include.page.media and include.page.media.size > 0 -%}
+<p class="pub-media">Media:
+  {%- for m in include.page.media %} <a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.outlet }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}
+</p>
+{%- endif -%}
