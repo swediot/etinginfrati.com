@@ -17,8 +17,8 @@ media:
     url: https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170
   - outlet: Tages-Anzeiger
     url: https://www.tagesanzeiger.ch/ai-studie-20000-zusaetzliche-arbeitslose-in-der-schweiz-837885467086
-  - outlet: RTS
-    url: https://www.rts.ch/info/economie/2026/article/ia-et-chomage-en-suisse-un-fort-impact-montre-une-etude-29448659.html
+  - outlet: SRF
+    url: https://www.srf.ch/news/wirtschaft/studie-der-kof-stellenabbau-durch-ki-darum-ist-die-schweiz-frueh-betroffen
 ---
 
 ## Abstract
