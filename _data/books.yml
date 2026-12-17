@@ -1,15 +1,15 @@
-year_count: '203'
+year_count: '204'
 to_read_count: '1442'
 currently_reading:
 - title: There's No Such Thing as an Easy Job
   author: Kikuko Tsumura
   url: https://app.thestorygraph.com/books/8a5ec41a-1e9f-462f-ad6c-cc01ddfc5b6d
   image: https://cdn.thestorygraph.com/ggcnumop1swisad6kun64sid4vip
+recently_read:
 - title: Stories of Your Life and Others
   author: Ted Chiang
   url: https://app.thestorygraph.com/books/75efee6b-7622-4971-ad1e-95f85a8eb775
   image: https://cdn.thestorygraph.com/erizrwe3hah7bdorcwksf1l15xf2
-recently_read:
 - title: 'Super Nintendo: The Game-Changing Company that Unlocked the Power of Play'
   author: Keza MacDonald
   url: https://app.thestorygraph.com/books/307b9cc8-57c0-4c48-b84e-55a57670c009
@@ -26,28 +26,24 @@ recently_read:
   author: Haruki Murakami
   url: https://app.thestorygraph.com/books/317c8629-bcbe-4a6f-a97a-848e784a49d0
   image: https://cdn.thestorygraph.com/u05igt87tzedgdu538sb70yhnf8r
-- title: Strange Pictures
-  author: Uketsu
-  url: https://app.thestorygraph.com/books/d299f4ac-a4c4-40ad-ab6e-192a155068e7
-  image: https://cdn.thestorygraph.com/ntia76nxtfcfn43vdprov53rs3ge
 recent_five_star:
-- title: Heart, Be at Peace
-  author: Donal Ryan
-  url: https://app.thestorygraph.com/books/ef8b276a-7ee6-4b5d-ba65-563870011606
-  image: https://cdn.thestorygraph.com/dcvp0b39iff2kmv9s9rv2ulg3gqg
-- title: Light and Thread
-  author: Han Kang
-  url: https://app.thestorygraph.com/books/9854f297-f9b1-4020-becc-8d5721012ec3
-  image: https://cdn.thestorygraph.com/17vtnwtgxer4zwcqm7pridppwijy
-- title: The Wax Child
-  author: Olga Ravn
-  url: https://app.thestorygraph.com/books/b9d670ad-56a4-4b68-96d9-6cd68630804c
-  image: https://cdn.thestorygraph.com/c0w6qffxsvhr5hrmfrjtn8kux177
-- title: Rejection
-  author: Tony Tulathimutte
-  url: https://app.thestorygraph.com/books/cfb2f1ce-46d9-424b-8f67-ef48e9fa42e5
-  image: https://cdn.thestorygraph.com/drm33l02nuhjdlmxi57y5rs9i60b
-- title: Sky Daddy
-  author: Kate Folk
-  url: https://app.thestorygraph.com/books/80848959-e72c-4b64-8d8b-7912843a6423
-  image: https://cdn.thestorygraph.com/s30azdudyd45n46nqyf6f5q1fdhv
+- title: Intermezzo
+  author: Sally Rooney
+  url: https://app.thestorygraph.com/books/1c8879fe-1017-41dd-830f-69eb33ca34b6
+  image: https://cdn.thestorygraph.com/duug9oajy2guswr98zdu5wt491a4
+- title: The Summer My Mother Had Green Eyes
+  author: Tatiana Țîbuleac
+  url: https://app.thestorygraph.com/books/062c9d8d-3ca8-4a64-b6f9-114810d4b06f
+  image: https://cdn.thestorygraph.com/s7biemu80don25crqfjp69tnhmq8
+- title: 'Motherland: A Feminist History of Modern Russia, from Revolution to Autocracy'
+  author: Julia Ioffe
+  url: https://app.thestorygraph.com/books/b9fe9440-3b41-4504-bfee-a5825abf3ad0
+  image: https://cdn.thestorygraph.com/zuocyvlf9mllxa76l1tb00xj5i3u
+- title: 'Evicted: Poverty and Profit in the American City'
+  author: Matthew Desmond
+  url: https://app.thestorygraph.com/books/cbf41dd6-7dfd-43f1-a505-25794144519d
+  image: https://cdn.thestorygraph.com/m2i5vylftffrm26r1p3rvcksmcxi
+- title: The Buddha in the Attic
+  author: Julie Otsuka
+  url: https://app.thestorygraph.com/books/79ec7d41-7b14-430d-9331-16c90c32a622
+  image: https://cdn.thestorygraph.com/2jsff281oyp02vl60ru3lfroierf
