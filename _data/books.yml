@@ -1,11 +1,19 @@
-year_count: '204'
-to_read_count: '1442'
+year_count: '205'
+to_read_count: '1441'
 currently_reading:
+- title: The Things We Never Say
+  author: Elizabeth Strout
+  url: https://app.thestorygraph.com/books/19c43a15-6682-4cbb-9f54-f64302a48c0d
+  image: https://cdn.thestorygraph.com/8u5oqbe53let7zm7lxryvwr59xoo
+- title: 'The Lumumba Plot: The Secret History of the CIA and a Cold War Assassination'
+  author: Stuart A. Reid
+  url: https://app.thestorygraph.com/books/e780fcb7-0216-476e-8d18-3815f2a24fee
+  image: https://cdn.thestorygraph.com/wzgjdijuywyyv4mktuiy5faoqesl
+recently_read:
 - title: There's No Such Thing as an Easy Job
   author: Kikuko Tsumura
   url: https://app.thestorygraph.com/books/8a5ec41a-1e9f-462f-ad6c-cc01ddfc5b6d
   image: https://cdn.thestorygraph.com/ggcnumop1swisad6kun64sid4vip
-recently_read:
 - title: Stories of Your Life and Others
   author: Ted Chiang
   url: https://app.thestorygraph.com/books/75efee6b-7622-4971-ad1e-95f85a8eb775
@@ -22,28 +30,24 @@ recently_read:
   author: Amina Cain
   url: https://app.thestorygraph.com/books/bcbc246c-6d1f-40ca-9520-ad16a9a2798d
   image: https://cdn.thestorygraph.com/vmd0fkmdm3bh6qe7lpkxkkndm0p1
-- title: 'Murakami T: The T-Shirts I Love'
-  author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/317c8629-bcbe-4a6f-a97a-848e784a49d0
-  image: https://cdn.thestorygraph.com/u05igt87tzedgdu538sb70yhnf8r
 recent_five_star:
-- title: Intermezzo
-  author: Sally Rooney
-  url: https://app.thestorygraph.com/books/1c8879fe-1017-41dd-830f-69eb33ca34b6
-  image: https://cdn.thestorygraph.com/duug9oajy2guswr98zdu5wt491a4
-- title: The Summer My Mother Had Green Eyes
-  author: Tatiana Țîbuleac
-  url: https://app.thestorygraph.com/books/062c9d8d-3ca8-4a64-b6f9-114810d4b06f
-  image: https://cdn.thestorygraph.com/s7biemu80don25crqfjp69tnhmq8
-- title: 'Motherland: A Feminist History of Modern Russia, from Revolution to Autocracy'
-  author: Julia Ioffe
-  url: https://app.thestorygraph.com/books/b9fe9440-3b41-4504-bfee-a5825abf3ad0
-  image: https://cdn.thestorygraph.com/zuocyvlf9mllxa76l1tb00xj5i3u
-- title: 'Evicted: Poverty and Profit in the American City'
-  author: Matthew Desmond
-  url: https://app.thestorygraph.com/books/cbf41dd6-7dfd-43f1-a505-25794144519d
-  image: https://cdn.thestorygraph.com/m2i5vylftffrm26r1p3rvcksmcxi
-- title: The Buddha in the Attic
-  author: Julie Otsuka
-  url: https://app.thestorygraph.com/books/79ec7d41-7b14-430d-9331-16c90c32a622
-  image: https://cdn.thestorygraph.com/2jsff281oyp02vl60ru3lfroierf
+- title: Burnt Sugar
+  author: Avni Doshi
+  url: https://app.thestorygraph.com/books/c8a9825d-a32b-4325-b3ad-476a472a29fd
+  image: https://cdn.thestorygraph.com/c8zcihyac0ac5tci1ibpshak0z72
+- title: 'The Finest Hotel in Kabul: A People''s History of Afghanistan'
+  author: Lyse Doucet
+  url: https://app.thestorygraph.com/books/c1b96ed6-0496-4217-a7ff-1bdc83f975e4
+  image: https://cdn.thestorygraph.com/y1mlkdilws1oaby4ie47m3ldw899
+- title: Live Fast
+  author: Brigitte Giraud
+  url: https://app.thestorygraph.com/books/c17e2c94-c230-4590-90ee-000a739ba7e4
+  image: https://cdn.thestorygraph.com/7ph49bv1au2hzz3y5pfkdn9v95ni
+- title: The Boy, the Mole, the Fox and the Horse
+  author: Charlie Mackesy
+  url: https://app.thestorygraph.com/books/9f1208c1-cde1-4007-a78e-f451ed099e8a
+  image: https://cdn.thestorygraph.com/037r017o5sndn0uz9efwqbii6uld
+- title: Long Distance
+  author: Ayşegül Savaş
+  url: https://app.thestorygraph.com/books/dc450f7b-5499-488b-9b7f-232ce300756c
+  image: https://cdn.thestorygraph.com/x6h88yyiirqizumk9aanb7r55mq4
