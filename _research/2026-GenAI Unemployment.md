@@ -3,7 +3,7 @@ title: "Generative AI and Unemployment"
 collection: research
 excerpt: 
 date: 12/2026
-venue: "URPP Equality of Opportunity Research Series #105"
+venue: "IZA Discussion Paper No. 19192"
 authors:
   - David Dorn
   - Giulian Etingin-Frati
@@ -11,7 +11,7 @@ authors:
   - Andreas I. Mueller
   - Michael Siegenthaler
 category: working_paper
-paperurl: /files/2026 - GenAI Unemployment.pdf
+paperurl: https://docs.iza.org/dp19192.pdf
 media:
   - outlet: NZZ
     url: https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170
