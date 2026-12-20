@@ -31,24 +31,23 @@ recently_read:
   url: https://app.thestorygraph.com/books/bcbc246c-6d1f-40ca-9520-ad16a9a2798d
   image: https://cdn.thestorygraph.com/vmd0fkmdm3bh6qe7lpkxkkndm0p1
 recent_five_star:
-- title: Colorless Tsukuru Tazaki and His Years of Pilgrimage
-  author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/5568d8e9-4ed2-4a1f-80a5-9d2bf811f607
-  image: https://cdn.thestorygraph.com/nr1x4gsii7o4t2kjy5q9izvq7gci
-- title: 'Enemy of All Mankind: A True Story of Piracy, Power, and History''s First
-    Global Manhunt'
-  author: Steven Johnson
-  url: https://app.thestorygraph.com/books/f750cd95-c9ac-4829-a5d7-93582d266e08
-  image: https://cdn.thestorygraph.com/kzsgb4hy8gpzwgvhj269qd2w9fay
-- title: Sky Daddy
-  author: Kate Folk
-  url: https://app.thestorygraph.com/books/80848959-e72c-4b64-8d8b-7912843a6423
-  image: https://cdn.thestorygraph.com/s30azdudyd45n46nqyf6f5q1fdhv
-- title: After the Quake
-  author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/3fcb8935-b568-4805-89ef-57153797a336
-  image: https://cdn.thestorygraph.com/imfi4mcfxftypfljxsgsua3smpxq
-- title: Homesick for Another World
-  author: Ottessa Moshfegh
-  url: https://app.thestorygraph.com/books/ef9fd9bd-c330-4034-99e4-bf8dca679eb9
-  image: https://cdn.thestorygraph.com/kz9s6ux9lgtum9phiz543qmm8zo0
+- title: The Sunflower Boys
+  author: Sam Wachman
+  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
+  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
+- title: Julia
+  author: Sandra Newman
+  url: https://app.thestorygraph.com/books/735ac1ea-bf65-4122-99f4-4e1345690f41
+  image: https://cdn.thestorygraph.com/8sep16g3qz3pueb3jwwipfyeypkk
+- title: Hunchback
+  author: Saou Ichikawa
+  url: https://app.thestorygraph.com/books/a850435e-ea74-4da2-823f-b0b01f93bb4f
+  image: https://cdn.thestorygraph.com/q6zlvpws7mdlbgcjpn0vjps0fm1h
+- title: Saint X
+  author: Alexis Schaitkin
+  url: https://app.thestorygraph.com/books/67fa69db-c02d-4304-9195-93848ea2a371
+  image: https://cdn.thestorygraph.com/ghvty0r5x52k39tnofh3dbcdys6w
+- title: Black Girl You Are Atlas
+  author: Renée Watson
+  url: https://app.thestorygraph.com/books/36f1d338-c693-4168-864e-f1da68a02674
+  image: https://cdn.thestorygraph.com/e7em1baii619so5uizxxzrnl9p5x
