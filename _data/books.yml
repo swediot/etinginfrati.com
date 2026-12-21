@@ -1,15 +1,15 @@
-year_count: '205'
+year_count: '206'
 to_read_count: '1442'
 currently_reading:
-- title: The Things We Never Say
-  author: Elizabeth Strout
-  url: https://app.thestorygraph.com/books/19c43a15-6682-4cbb-9f54-f64302a48c0d
-  image: https://cdn.thestorygraph.com/8u5oqbe53let7zm7lxryvwr59xoo
 - title: 'The Lumumba Plot: The Secret History of the CIA and a Cold War Assassination'
   author: Stuart A. Reid
   url: https://app.thestorygraph.com/books/e780fcb7-0216-476e-8d18-3815f2a24fee
   image: https://cdn.thestorygraph.com/wzgjdijuywyyv4mktuiy5faoqesl
 recently_read:
+- title: The Things We Never Say
+  author: Elizabeth Strout
+  url: https://app.thestorygraph.com/books/19c43a15-6682-4cbb-9f54-f64302a48c0d
+  image: https://cdn.thestorygraph.com/8u5oqbe53let7zm7lxryvwr59xoo
 - title: There's No Such Thing as an Easy Job
   author: Kikuko Tsumura
   url: https://app.thestorygraph.com/books/8a5ec41a-1e9f-462f-ad6c-cc01ddfc5b6d
@@ -26,28 +26,24 @@ recently_read:
   author: Michelle Good
   url: https://app.thestorygraph.com/books/8a2d16ba-6ccc-4c6b-9a4d-2d06c9c2f8ad
   image: https://cdn.thestorygraph.com/zga25x2ntptxg3lym2hwekiqkj6x
-- title: Indelicacy
-  author: Amina Cain
-  url: https://app.thestorygraph.com/books/bcbc246c-6d1f-40ca-9520-ad16a9a2798d
-  image: https://cdn.thestorygraph.com/vmd0fkmdm3bh6qe7lpkxkkndm0p1
 recent_five_star:
-- title: The Sunflower Boys
-  author: Sam Wachman
-  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
-  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
-- title: Julia
-  author: Sandra Newman
-  url: https://app.thestorygraph.com/books/735ac1ea-bf65-4122-99f4-4e1345690f41
-  image: https://cdn.thestorygraph.com/8sep16g3qz3pueb3jwwipfyeypkk
-- title: Hunchback
-  author: Saou Ichikawa
-  url: https://app.thestorygraph.com/books/a850435e-ea74-4da2-823f-b0b01f93bb4f
-  image: https://cdn.thestorygraph.com/q6zlvpws7mdlbgcjpn0vjps0fm1h
-- title: Saint X
-  author: Alexis Schaitkin
-  url: https://app.thestorygraph.com/books/67fa69db-c02d-4304-9195-93848ea2a371
-  image: https://cdn.thestorygraph.com/ghvty0r5x52k39tnofh3dbcdys6w
-- title: Black Girl You Are Atlas
-  author: Renée Watson
-  url: https://app.thestorygraph.com/books/36f1d338-c693-4168-864e-f1da68a02674
-  image: https://cdn.thestorygraph.com/e7em1baii619so5uizxxzrnl9p5x
+- title: Burnt Sugar
+  author: Avni Doshi
+  url: https://app.thestorygraph.com/books/c8a9825d-a32b-4325-b3ad-476a472a29fd
+  image: https://cdn.thestorygraph.com/c8zcihyac0ac5tci1ibpshak0z72
+- title: 'How Far the Light Reaches: A Life in Ten Sea Creatures'
+  author: Sabrina Imbler
+  url: https://app.thestorygraph.com/books/cff50eb3-7c17-42da-813e-cd66f9addedf
+  image: https://cdn.thestorygraph.com/0znwd7yxzf7o46od8nc5cfjwiizw
+- title: After the Quake
+  author: Haruki Murakami
+  url: https://app.thestorygraph.com/books/3fcb8935-b568-4805-89ef-57153797a336
+  image: https://cdn.thestorygraph.com/imfi4mcfxftypfljxsgsua3smpxq
+- title: The English Understand Wool
+  author: Helen DeWitt
+  url: https://app.thestorygraph.com/books/1c2aaa8c-98bf-4e0e-a022-80da11a2ea2e
+  image: https://cdn.thestorygraph.com/tc513ggp3m7ye3v36z1e7nwvfmnw
+- title: Et la joie de vivre
+  author: Gisèle Pelicot
+  url: https://app.thestorygraph.com/books/88880c6f-bfbe-4bc8-9e5d-d4a00e64d02b
+  image: https://cdn.thestorygraph.com/xjlkto608bvrkub2jq1ivk7088uo
