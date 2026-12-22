@@ -1,11 +1,19 @@
-year_count: '206'
-to_read_count: '1442'
+year_count: '207'
+to_read_count: '1441'
 currently_reading:
+- title: Winter in the Blood
+  author: James Welch
+  url: https://app.thestorygraph.com/books/328a07f4-91a7-4b97-9034-955765818d74
+  image: https://cdn.thestorygraph.com/3cv39o63mrxacotro2r7wlsjtz5z
 - title: 'The Lumumba Plot: The Secret History of the CIA and a Cold War Assassination'
   author: Stuart A. Reid
   url: https://app.thestorygraph.com/books/e780fcb7-0216-476e-8d18-3815f2a24fee
   image: https://cdn.thestorygraph.com/wzgjdijuywyyv4mktuiy5faoqesl
 recently_read:
+- title: My Dreadful Body
+  author: Egana Djabbarova
+  url: https://app.thestorygraph.com/books/cf614678-17f3-462f-8511-a852c3daecb6
+  image: https://cdn.thestorygraph.com/liebdn4xtiv1460ff2x1junm5pn1
 - title: The Things We Never Say
   author: Elizabeth Strout
   url: https://app.thestorygraph.com/books/19c43a15-6682-4cbb-9f54-f64302a48c0d
@@ -22,28 +30,24 @@ recently_read:
   author: Keza MacDonald
   url: https://app.thestorygraph.com/books/307b9cc8-57c0-4c48-b84e-55a57670c009
   image: https://cdn.thestorygraph.com/o7tmx35x4vu3xp6h0zle2kfnyrzk
-- title: 'Truth Telling: Seven Conversations about Indigenous Life in Canada'
-  author: Michelle Good
-  url: https://app.thestorygraph.com/books/8a2d16ba-6ccc-4c6b-9a4d-2d06c9c2f8ad
-  image: https://cdn.thestorygraph.com/zga25x2ntptxg3lym2hwekiqkj6x
 recent_five_star:
-- title: Burnt Sugar
-  author: Avni Doshi
-  url: https://app.thestorygraph.com/books/c8a9825d-a32b-4325-b3ad-476a472a29fd
-  image: https://cdn.thestorygraph.com/c8zcihyac0ac5tci1ibpshak0z72
-- title: 'How Far the Light Reaches: A Life in Ten Sea Creatures'
-  author: Sabrina Imbler
-  url: https://app.thestorygraph.com/books/cff50eb3-7c17-42da-813e-cd66f9addedf
-  image: https://cdn.thestorygraph.com/0znwd7yxzf7o46od8nc5cfjwiizw
-- title: After the Quake
+- title: A Single Man
+  author: Christopher Isherwood
+  url: https://app.thestorygraph.com/books/92907123-4f77-4084-b7fa-0e6f914a9ef3
+  image: https://cdn.thestorygraph.com/hngm56pwimx5jfv4klx5qwaeusjs
+- title: Etna
+  author: Paul Yoon
+  url: https://app.thestorygraph.com/books/5cc05383-1382-47bd-9ced-76d42522b0cf
+  image: https://cdn.thestorygraph.com/789lnfn5vs2ldth1wfvcblov5zj4
+- title: Old God's Time
+  author: Sebastian Barry
+  url: https://app.thestorygraph.com/books/2b871acd-5c20-4966-be8c-5cf901fe99e1
+  image: https://cdn.thestorygraph.com/txb45g5ne1b7fxjbhkmeaqnvj0m1
+- title: The Emperor of Gladness
+  author: Ocean Vuong
+  url: https://app.thestorygraph.com/books/1397b44d-21d3-418e-a325-db1730c08f4a
+  image: https://cdn.thestorygraph.com/yyhygythem9wk28ws6vsad9a3tck
+- title: The Strange Library
   author: Haruki Murakami
-  url: https://app.thestorygraph.com/books/3fcb8935-b568-4805-89ef-57153797a336
-  image: https://cdn.thestorygraph.com/imfi4mcfxftypfljxsgsua3smpxq
-- title: The English Understand Wool
-  author: Helen DeWitt
-  url: https://app.thestorygraph.com/books/1c2aaa8c-98bf-4e0e-a022-80da11a2ea2e
-  image: https://cdn.thestorygraph.com/tc513ggp3m7ye3v36z1e7nwvfmnw
-- title: Et la joie de vivre
-  author: Gisèle Pelicot
-  url: https://app.thestorygraph.com/books/88880c6f-bfbe-4bc8-9e5d-d4a00e64d02b
-  image: https://cdn.thestorygraph.com/xjlkto608bvrkub2jq1ivk7088uo
+  url: https://app.thestorygraph.com/books/d0c3c592-7c5f-4cba-b811-7437ede01a25
+  image: https://cdn.thestorygraph.com/xdf7wzbdr7rvjle2b955m0gkb0g9
