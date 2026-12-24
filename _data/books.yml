@@ -27,24 +27,23 @@ recently_read:
   url: https://app.thestorygraph.com/books/75efee6b-7622-4971-ad1e-95f85a8eb775
   image: https://cdn.thestorygraph.com/erizrwe3hah7bdorcwksf1l15xf2
 recent_five_star:
-- title: The Sunflower Boys
-  author: Sam Wachman
-  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
-  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
-- title: Five Little Indians
-  author: Michelle Good
-  url: https://app.thestorygraph.com/books/54bb11e6-6eca-49ff-9801-2b963583ece1
-  image: https://cdn.thestorygraph.com/ksiuo9w2epqr8ug449dn3mybu7g5
-- title: So Long a Letter
-  author: Mariama Bâ
-  url: https://app.thestorygraph.com/books/07b02450-c5db-4bf2-b57f-7f69eca5fd65
-  image: https://cdn.thestorygraph.com/77aethja0668kjj1fhxu1nfmlhhv
-- title: 'Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings
-    of Plants'
-  author: Robin Wall Kimmerer
-  url: https://app.thestorygraph.com/books/cc0a72df-968e-4c9c-8e5f-e24fef28eca5
-  image: https://cdn.thestorygraph.com/whbvd725ifvtjdhrpy5qh460hj8m
-- title: The Pisces
+- title: 'The Abandoners: Of Mothers and Monsters'
+  author: Begoña Gómez Urzaiz
+  url: https://app.thestorygraph.com/books/0376fc83-2e53-445d-8314-c63402cc1425
+  image: https://cdn.thestorygraph.com/xnmebubd0q8mt2kfzqbv13ew91r5
+- title: 'How Far the Light Reaches: A Life in Ten Sea Creatures'
+  author: Sabrina Imbler
+  url: https://app.thestorygraph.com/books/cff50eb3-7c17-42da-813e-cd66f9addedf
+  image: https://cdn.thestorygraph.com/0znwd7yxzf7o46od8nc5cfjwiizw
+- title: Death Valley
   author: Melissa Broder
-  url: https://app.thestorygraph.com/books/70444842-9afa-40f2-9dc3-daf9eed47766
-  image: https://cdn.thestorygraph.com/8lrugja48ggs3um2p0ulp96rf44n
+  url: https://app.thestorygraph.com/books/19687ad8-64ab-45ee-ad00-54ad8e3f3db4
+  image: https://cdn.thestorygraph.com/g9l3i20j968nsdf8ta4io0rtyeaf
+- title: Julia
+  author: Sandra Newman
+  url: https://app.thestorygraph.com/books/735ac1ea-bf65-4122-99f4-4e1345690f41
+  image: https://cdn.thestorygraph.com/8sep16g3qz3pueb3jwwipfyeypkk
+- title: 'The Finest Hotel in Kabul: A People''s History of Afghanistan'
+  author: Lyse Doucet
+  url: https://app.thestorygraph.com/books/c1b96ed6-0496-4217-a7ff-1bdc83f975e4
+  image: https://cdn.thestorygraph.com/y1mlkdilws1oaby4ie47m3ldw899
