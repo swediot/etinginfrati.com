@@ -1,15 +1,15 @@
-year_count: '207'
+year_count: '208'
 to_read_count: '1441'
 currently_reading:
-- title: Winter in the Blood
-  author: James Welch
-  url: https://app.thestorygraph.com/books/328a07f4-91a7-4b97-9034-955765818d74
-  image: https://cdn.thestorygraph.com/3cv39o63mrxacotro2r7wlsjtz5z
 - title: 'The Lumumba Plot: The Secret History of the CIA and a Cold War Assassination'
   author: Stuart A. Reid
   url: https://app.thestorygraph.com/books/e780fcb7-0216-476e-8d18-3815f2a24fee
   image: https://cdn.thestorygraph.com/wzgjdijuywyyv4mktuiy5faoqesl
 recently_read:
+- title: Winter in the Blood
+  author: James Welch
+  url: https://app.thestorygraph.com/books/328a07f4-91a7-4b97-9034-955765818d74
+  image: https://cdn.thestorygraph.com/3cv39o63mrxacotro2r7wlsjtz5z
 - title: My Dreadful Body
   author: Egana Djabbarova
   url: https://app.thestorygraph.com/books/cf614678-17f3-462f-8511-a852c3daecb6
@@ -26,28 +26,25 @@ recently_read:
   author: Ted Chiang
   url: https://app.thestorygraph.com/books/75efee6b-7622-4971-ad1e-95f85a8eb775
   image: https://cdn.thestorygraph.com/erizrwe3hah7bdorcwksf1l15xf2
-- title: 'Super Nintendo: The Game-Changing Company that Unlocked the Power of Play'
-  author: Keza MacDonald
-  url: https://app.thestorygraph.com/books/307b9cc8-57c0-4c48-b84e-55a57670c009
-  image: https://cdn.thestorygraph.com/o7tmx35x4vu3xp6h0zle2kfnyrzk
 recent_five_star:
-- title: The Buddha in the Attic
-  author: Julie Otsuka
-  url: https://app.thestorygraph.com/books/79ec7d41-7b14-430d-9331-16c90c32a622
-  image: https://cdn.thestorygraph.com/2jsff281oyp02vl60ru3lfroierf
-- title: The Book of Chameleons
-  author: José Eduardo Agualusa
-  url: https://app.thestorygraph.com/books/6df4c867-7190-4064-81c1-e2a75f58f5b1
-  image: https://cdn.thestorygraph.com/zlwrxpsca0cp7bi1jbck7oo3anuk
-- title: Long Distance
-  author: Ayşegül Savaş
-  url: https://app.thestorygraph.com/books/dc450f7b-5499-488b-9b7f-232ce300756c
-  image: https://cdn.thestorygraph.com/x6h88yyiirqizumk9aanb7r55mq4
-- title: 'Indignity: A Life Reimagined'
-  author: Lea Ypi
-  url: https://app.thestorygraph.com/books/220aea29-683e-4e56-8f63-ff6628aebb16
-  image: https://cdn.thestorygraph.com/r1f3gi47o6bz0mfi1lgawn49g9v3
-- title: Trilogy
-  author: May-Brit Akerholt, Jon Fosse
-  url: https://app.thestorygraph.com/books/22cfcc06-a3f2-4c42-b689-a5964353ccf8
-  image: https://cdn.thestorygraph.com/wn8oywaxk7b8mght58kc2zbi3g4c
+- title: The Sunflower Boys
+  author: Sam Wachman
+  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
+  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
+- title: Five Little Indians
+  author: Michelle Good
+  url: https://app.thestorygraph.com/books/54bb11e6-6eca-49ff-9801-2b963583ece1
+  image: https://cdn.thestorygraph.com/ksiuo9w2epqr8ug449dn3mybu7g5
+- title: So Long a Letter
+  author: Mariama Bâ
+  url: https://app.thestorygraph.com/books/07b02450-c5db-4bf2-b57f-7f69eca5fd65
+  image: https://cdn.thestorygraph.com/77aethja0668kjj1fhxu1nfmlhhv
+- title: 'Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings
+    of Plants'
+  author: Robin Wall Kimmerer
+  url: https://app.thestorygraph.com/books/cc0a72df-968e-4c9c-8e5f-e24fef28eca5
+  image: https://cdn.thestorygraph.com/whbvd725ifvtjdhrpy5qh460hj8m
+- title: The Pisces
+  author: Melissa Broder
+  url: https://app.thestorygraph.com/books/70444842-9afa-40f2-9dc3-daf9eed47766
+  image: https://cdn.thestorygraph.com/8lrugja48ggs3um2p0ulp96rf44n
