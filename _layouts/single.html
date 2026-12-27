@@ -52,7 +52,7 @@ layout: default
           <p class="page__venue"> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date:
             "%Y" }} </p>
           {% elsif page.venue and page.date %}
-          <p class="page__venue">{% unless page.category == 'working_paper' %}Published in {% endunless %}<i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y"
+          <p class="page__venue">{% unless page.category == 'working_paper' %}Published in {% endunless %}<i>{% if page.venueurl %}<a href="{{ page.venueurl }}">{{ page.venue }}</a>{% else %}{{ page.venue }}{% endif %}</i>, {{ page.date | default: "1900-01-01" | date: "%Y"
             }} </p>
           {% elsif page.date %}
           <p class="page__date"><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> <time

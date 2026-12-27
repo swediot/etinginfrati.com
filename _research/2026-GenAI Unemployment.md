@@ -4,6 +4,7 @@ collection: research
 excerpt: 
 date: 12/2026
 venue: "IZA Discussion Paper No. 19192"
+venueurl: https://www.iza.org/publications/dp/19192/generative-ai-and-unemployment
 authors:
   - David Dorn
   - Giulian Etingin-Frati

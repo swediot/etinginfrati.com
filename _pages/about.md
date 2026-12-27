@@ -17,7 +17,7 @@ I'm an early career researcher in labour economics with a focus on non-wage amen
 <ul>
   {% assign sorted_papers = site.research | sort: 'date' | reverse %}
   {% for paper in sorted_papers limit:2 %}
-    <li><a href="{{ paper.url }}">{{ paper.title }}</a><br><i>{{ paper.venue }} ({{ paper.date | date: "%Y" }})</i></li>
+    <li><a href="{{ paper.url }}">{{ paper.title }}</a><br><i>{% if paper.venueurl %}<a href="{{ paper.venueurl }}">{{ paper.venue }}</a>{% else %}{{ paper.venue }}{% endif %} ({{ paper.date | date: "%Y" }})</i></li>
   {% endfor %}
 </ul> 
 <p style="text-align: right;"><a href="/research/">All papers &rarr;</a></p> 
