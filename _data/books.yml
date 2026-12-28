@@ -1,15 +1,20 @@
-year_count: '208'
+year_count: '209'
 to_read_count: '1441'
 currently_reading:
-- title: Primeval and Other Times
-  author: Olga Tokarczuk
-  url: https://app.thestorygraph.com/books/efb80192-4f35-4bed-bad8-6b36a32f3011
-  image: https://cdn.thestorygraph.com/wl37dt8s8luyoh43pycldyhjoee9
+- title: 'What Makes a Terrorist: Economics and the Roots of Terrorism - 10th Anniversary
+    Edition'
+  author: Alan B. Krueger
+  url: https://app.thestorygraph.com/books/a77000f7-6907-46f3-a7de-ba88556cc46a
+  image: https://cdn.thestorygraph.com/ad7qaecpsm8rqc3g09muj99xakj8
 - title: 'The Lumumba Plot: The Secret History of the CIA and a Cold War Assassination'
   author: Stuart A. Reid
   url: https://app.thestorygraph.com/books/e780fcb7-0216-476e-8d18-3815f2a24fee
   image: https://cdn.thestorygraph.com/wzgjdijuywyyv4mktuiy5faoqesl
 recently_read:
+- title: Primeval and Other Times
+  author: Olga Tokarczuk
+  url: https://app.thestorygraph.com/books/efb80192-4f35-4bed-bad8-6b36a32f3011
+  image: https://cdn.thestorygraph.com/wl37dt8s8luyoh43pycldyhjoee9
 - title: Winter in the Blood
   author: James Welch
   url: https://app.thestorygraph.com/books/328a07f4-91a7-4b97-9034-955765818d74
@@ -26,28 +31,25 @@ recently_read:
   author: Kikuko Tsumura
   url: https://app.thestorygraph.com/books/8a5ec41a-1e9f-462f-ad6c-cc01ddfc5b6d
   image: https://cdn.thestorygraph.com/ggcnumop1swisad6kun64sid4vip
-- title: Stories of Your Life and Others
-  author: Ted Chiang
-  url: https://app.thestorygraph.com/books/75efee6b-7622-4971-ad1e-95f85a8eb775
-  image: https://cdn.thestorygraph.com/erizrwe3hah7bdorcwksf1l15xf2
 recent_five_star:
-- title: The Lost Daughter
-  author: Elena Ferrante
-  url: https://app.thestorygraph.com/books/fee0dc96-8057-49d4-871c-4649b9b8cdb4
-  image: https://cdn.thestorygraph.com/7q7t7eee7ufuo0xtr5y6h1ykp9gz
-- title: 'The Finest Hotel in Kabul: A People''s History of Afghanistan'
-  author: Lyse Doucet
-  url: https://app.thestorygraph.com/books/c1b96ed6-0496-4217-a7ff-1bdc83f975e4
-  image: https://cdn.thestorygraph.com/y1mlkdilws1oaby4ie47m3ldw899
-- title: 'Diary of a Murderer: And Other Stories'
-  author: Young-Ha Kim
-  url: https://app.thestorygraph.com/books/8f0f53b9-ee2c-438f-a155-dd1dba7cdb3f
-  image: https://cdn.thestorygraph.com/a8rm3dqfozaj6kbutna3fxia0d26
-- title: Will You Care If I Die?
-  author: Nicolas Lunabba
-  url: https://app.thestorygraph.com/books/92c3ff8c-a85b-40d0-aa79-a990fa2494a6
-  image: https://cdn.thestorygraph.com/ya1y2fpx5qnocyttvr0848osk5vv
-- title: Transcendent Kingdom
-  author: Yaa Gyasi
-  url: https://app.thestorygraph.com/books/c7ff491a-7fb6-404f-a271-8f6b4ed21126
-  image: https://cdn.thestorygraph.com/tkpvx1od7nj2kdelmccdy0osxldw
+- title: Black Girl You Are Atlas
+  author: Renée Watson
+  url: https://app.thestorygraph.com/books/36f1d338-c693-4168-864e-f1da68a02674
+  image: https://cdn.thestorygraph.com/e7em1baii619so5uizxxzrnl9p5x
+- title: A Family Matter
+  author: Claire Lynch
+  url: https://app.thestorygraph.com/books/841279e8-3b9c-4c93-baa0-18e4b0fece5f
+  image: https://cdn.thestorygraph.com/e46cbs9paljgd5kz0mgqnkn3mnp8
+- title: 'Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings
+    of Plants'
+  author: Robin Wall Kimmerer
+  url: https://app.thestorygraph.com/books/cc0a72df-968e-4c9c-8e5f-e24fef28eca5
+  image: https://cdn.thestorygraph.com/whbvd725ifvtjdhrpy5qh460hj8m
+- title: The Pearl
+  author: John Steinbeck
+  url: https://app.thestorygraph.com/books/af47adf4-32ac-48db-a3ee-8cf50dd9afb4
+  image: https://cdn.thestorygraph.com/l9kcx1usx17vsynvc0txlc4qrpod
+- title: The Sunflower Boys
+  author: Sam Wachman
+  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
+  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
