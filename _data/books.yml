@@ -32,23 +32,23 @@ recently_read:
   url: https://app.thestorygraph.com/books/19c43a15-6682-4cbb-9f54-f64302a48c0d
   image: https://cdn.thestorygraph.com/8u5oqbe53let7zm7lxryvwr59xoo
 recent_five_star:
-- title: The Ethnic Cleansing of Palestine
-  author: Ilan Pappé
-  url: https://app.thestorygraph.com/books/5f89c282-c594-461d-a01b-44b1ff16230b
-  image: https://cdn.thestorygraph.com/kmwze6y36tdjun0b7b2iockymrje
-- title: The Cellist of Sarajevo
-  author: Steven Galloway
-  url: https://app.thestorygraph.com/books/7794abdb-89a1-4c91-bc09-f739341b91db
-  image: https://cdn.thestorygraph.com/erxsfjilgiu0z2uwippbc59tz49s
-- title: The Pearl
-  author: John Steinbeck
-  url: https://app.thestorygraph.com/books/af47adf4-32ac-48db-a3ee-8cf50dd9afb4
-  image: https://cdn.thestorygraph.com/l9kcx1usx17vsynvc0txlc4qrpod
-- title: May We Feed the King
-  author: Rebecca Perry
-  url: https://app.thestorygraph.com/books/fc6e9a79-0763-49c2-abcd-464d191c29d7
-  image: https://cdn.thestorygraph.com/2xzbqai9ky5iud2f4dow39fiocgm
-- title: Walk the Blue Fields
-  author: Claire Keegan
-  url: https://app.thestorygraph.com/books/3f497a61-b49d-4b70-8294-2df5c11744c9
-  image: https://cdn.thestorygraph.com/he0xfraihiapau9ihn6hj2eimfbi
+- title: 'Crossing: A Novel'
+  author: Pajtim Statovci
+  url: https://app.thestorygraph.com/books/998ba3fc-7b9a-4e07-a4c1-ed53b689e480
+  image: https://cdn.thestorygraph.com/tbuf3inimw1wgsnnaowanw0vwlw1
+- title: The Sunflower Boys
+  author: Sam Wachman
+  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
+  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
+- title: Primeval and Other Times
+  author: Olga Tokarczuk
+  url: https://app.thestorygraph.com/books/efb80192-4f35-4bed-bad8-6b36a32f3011
+  image: https://cdn.thestorygraph.com/wl37dt8s8luyoh43pycldyhjoee9
+- title: Rejection
+  author: Tony Tulathimutte
+  url: https://app.thestorygraph.com/books/cfb2f1ce-46d9-424b-8f67-ef48e9fa42e5
+  image: https://cdn.thestorygraph.com/drm33l02nuhjdlmxi57y5rs9i60b
+- title: China Room
+  author: Sunjeev Sahota
+  url: https://app.thestorygraph.com/books/a3c89af6-da40-4645-a08b-31023efcbcb2
+  image: https://cdn.thestorygraph.com/330weye8el0szmvg8abv1mlf04g8
