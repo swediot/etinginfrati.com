@@ -1,15 +1,15 @@
-year_count: '210'
-to_read_count: '1443'
+year_count: '211'
+to_read_count: '1445'
 currently_reading:
+- title: Anatomy of a Disappearance
+  author: Hisham Matar
+  url: https://app.thestorygraph.com/books/0b276d5b-d692-442d-91f1-90e4b03fbd6f
+  image: https://cdn.thestorygraph.com/xw36z75rwbg0hjmcvh40583l6egv
+recently_read:
 - title: Life
   author: Lu Yao
   url: https://app.thestorygraph.com/books/3b8af0d3-174e-4670-b0ea-ced167b3c7f4
   image: https://cdn.thestorygraph.com/d4ifoivxh4j4w4v85e59bchg0qlc
-- title: 'The Lumumba Plot: The Secret History of the CIA and a Cold War Assassination'
-  author: Stuart A. Reid
-  url: https://app.thestorygraph.com/books/e780fcb7-0216-476e-8d18-3815f2a24fee
-  image: https://cdn.thestorygraph.com/wzgjdijuywyyv4mktuiy5faoqesl
-recently_read:
 - title: 'What Makes a Terrorist: Economics and the Roots of Terrorism - 10th Anniversary
     Edition'
   author: Alan B. Krueger
@@ -27,28 +27,24 @@ recently_read:
   author: Egana Djabbarova
   url: https://app.thestorygraph.com/books/cf614678-17f3-462f-8511-a852c3daecb6
   image: https://cdn.thestorygraph.com/liebdn4xtiv1460ff2x1junm5pn1
-- title: The Things We Never Say
-  author: Elizabeth Strout
-  url: https://app.thestorygraph.com/books/19c43a15-6682-4cbb-9f54-f64302a48c0d
-  image: https://cdn.thestorygraph.com/8u5oqbe53let7zm7lxryvwr59xoo
 recent_five_star:
-- title: 'Crossing: A Novel'
+- title: 'The Hare with Amber Eyes: A Family''s Century of Art and Loss'
+  author: Edmund de Waal
+  url: https://app.thestorygraph.com/books/3a427943-f581-4fd6-9bb3-48ee0a38179c
+  image: https://cdn.thestorygraph.com/vbk7qsroxwh3swney3olgtxe3ptr
+- title: Bolla
   author: Pajtim Statovci
-  url: https://app.thestorygraph.com/books/998ba3fc-7b9a-4e07-a4c1-ed53b689e480
-  image: https://cdn.thestorygraph.com/tbuf3inimw1wgsnnaowanw0vwlw1
-- title: The Sunflower Boys
-  author: Sam Wachman
-  url: https://app.thestorygraph.com/books/27ddab39-2358-4ebb-9489-c68878ea8715
-  image: https://cdn.thestorygraph.com/gfizsfr7j9ynrnubbumweoeyutnt
-- title: Primeval and Other Times
-  author: Olga Tokarczuk
-  url: https://app.thestorygraph.com/books/efb80192-4f35-4bed-bad8-6b36a32f3011
-  image: https://cdn.thestorygraph.com/wl37dt8s8luyoh43pycldyhjoee9
-- title: Rejection
-  author: Tony Tulathimutte
-  url: https://app.thestorygraph.com/books/cfb2f1ce-46d9-424b-8f67-ef48e9fa42e5
-  image: https://cdn.thestorygraph.com/drm33l02nuhjdlmxi57y5rs9i60b
-- title: China Room
-  author: Sunjeev Sahota
-  url: https://app.thestorygraph.com/books/a3c89af6-da40-4645-a08b-31023efcbcb2
-  image: https://cdn.thestorygraph.com/330weye8el0szmvg8abv1mlf04g8
+  url: https://app.thestorygraph.com/books/0a43187a-8aa9-4059-9779-0728dbae683a
+  image: https://cdn.thestorygraph.com/14ftstuntpnhklijtains31fibxc
+- title: 'Motherland: A Feminist History of Modern Russia, from Revolution to Autocracy'
+  author: Julia Ioffe
+  url: https://app.thestorygraph.com/books/b9fe9440-3b41-4504-bfee-a5825abf3ad0
+  image: https://cdn.thestorygraph.com/zuocyvlf9mllxa76l1tb00xj5i3u
+- title: The Wax Child
+  author: Olga Ravn
+  url: https://app.thestorygraph.com/books/b9d670ad-56a4-4b68-96d9-6cd68630804c
+  image: https://cdn.thestorygraph.com/c0w6qffxsvhr5hrmfrjtn8kux177
+- title: The Lost Daughter
+  author: Elena Ferrante
+  url: https://app.thestorygraph.com/books/fee0dc96-8057-49d4-871c-4649b9b8cdb4
+  image: https://cdn.thestorygraph.com/7q7t7eee7ufuo0xtr5y6h1ykp9gz
