@@ -1,11 +1,15 @@
-year_count: '211'
-to_read_count: '1445'
+year_count: '0'
+to_read_count: '1444'
 currently_reading:
+- title: Everything Was Beautiful and Nothing Hurt
+  author: Ben Reeves
+  url: https://app.thestorygraph.com/books/c799d523-eb58-4779-b641-bdd8e4ec7503
+  image: https://cdn.thestorygraph.com/xd3nqo873qggb6ishbwfzweqnsyg
+recently_read:
 - title: Anatomy of a Disappearance
   author: Hisham Matar
   url: https://app.thestorygraph.com/books/0b276d5b-d692-442d-91f1-90e4b03fbd6f
   image: https://cdn.thestorygraph.com/xw36z75rwbg0hjmcvh40583l6egv
-recently_read:
 - title: Life
   author: Lu Yao
   url: https://app.thestorygraph.com/books/3b8af0d3-174e-4670-b0ea-ced167b3c7f4
@@ -23,28 +27,25 @@ recently_read:
   author: James Welch
   url: https://app.thestorygraph.com/books/328a07f4-91a7-4b97-9034-955765818d74
   image: https://cdn.thestorygraph.com/3cv39o63mrxacotro2r7wlsjtz5z
-- title: My Dreadful Body
-  author: Egana Djabbarova
-  url: https://app.thestorygraph.com/books/cf614678-17f3-462f-8511-a852c3daecb6
-  image: https://cdn.thestorygraph.com/liebdn4xtiv1460ff2x1junm5pn1
 recent_five_star:
-- title: 'The Hare with Amber Eyes: A Family''s Century of Art and Loss'
-  author: Edmund de Waal
-  url: https://app.thestorygraph.com/books/3a427943-f581-4fd6-9bb3-48ee0a38179c
-  image: https://cdn.thestorygraph.com/vbk7qsroxwh3swney3olgtxe3ptr
-- title: Bolla
-  author: Pajtim Statovci
-  url: https://app.thestorygraph.com/books/0a43187a-8aa9-4059-9779-0728dbae683a
-  image: https://cdn.thestorygraph.com/14ftstuntpnhklijtains31fibxc
-- title: 'Motherland: A Feminist History of Modern Russia, from Revolution to Autocracy'
-  author: Julia Ioffe
-  url: https://app.thestorygraph.com/books/b9fe9440-3b41-4504-bfee-a5825abf3ad0
-  image: https://cdn.thestorygraph.com/zuocyvlf9mllxa76l1tb00xj5i3u
-- title: The Wax Child
-  author: Olga Ravn
-  url: https://app.thestorygraph.com/books/b9d670ad-56a4-4b68-96d9-6cd68630804c
-  image: https://cdn.thestorygraph.com/c0w6qffxsvhr5hrmfrjtn8kux177
-- title: The Lost Daughter
-  author: Elena Ferrante
-  url: https://app.thestorygraph.com/books/fee0dc96-8057-49d4-871c-4649b9b8cdb4
-  image: https://cdn.thestorygraph.com/7q7t7eee7ufuo0xtr5y6h1ykp9gz
+- title: The Song of Achilles
+  author: Madeline Miller
+  url: https://app.thestorygraph.com/books/2d58bc85-116d-4c86-92b1-6b38f378f8cf
+  image: https://cdn.thestorygraph.com/m8cw3kb3qx4h2jl8kg0u4m3txhie
+- title: Walk the Blue Fields
+  author: Claire Keegan
+  url: https://app.thestorygraph.com/books/3f497a61-b49d-4b70-8294-2df5c11744c9
+  image: https://cdn.thestorygraph.com/he0xfraihiapau9ihn6hj2eimfbi
+- title: 'Entangled Life: How Fungi Make Our Worlds, Change Our Minds & Shape Our
+    Futures'
+  author: Merlin Sheldrake
+  url: https://app.thestorygraph.com/books/4587cebd-a6c9-43bd-a7b1-62b0bf04f3b9
+  image: https://cdn.thestorygraph.com/lt860qgiv7yvtvaf56pz2yv1pxvh
+- title: HHhH
+  author: Laurent Binet
+  url: https://app.thestorygraph.com/books/13fd1f92-685b-40bf-b8f8-a25a50fca73c
+  image: https://cdn.thestorygraph.com/22qialk4gjwrw4hkejc1w8pb2mjo
+- title: Trilogy
+  author: May-Brit Akerholt, Jon Fosse
+  url: https://app.thestorygraph.com/books/22cfcc06-a3f2-4c42-b689-a5964353ccf8
+  image: https://cdn.thestorygraph.com/wn8oywaxk7b8mght58kc2zbi3g4c
